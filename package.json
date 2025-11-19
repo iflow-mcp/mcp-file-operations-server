@@ -1,5 +1,5 @@
 {
-  "name": "file-operations-server",
+  "name": "@iflow-mcp/mcp-file-operations-server",
   "version": "1.0.0",
   "description": "MCP server for file operations with enhanced capabilities",
   "type": "module",
